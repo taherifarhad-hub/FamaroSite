@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محصولات — فامارو</title>
+    <meta name="description" content="مجموعه کامل پوشاک زنانه، بچه‌گانه، اکسسوری و لباس زیر فامارو." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-start">
+          <button type="button" class="icon-btn" data-drawer-open aria-label="باز کردن منو">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <a href="./index.html" class="brand-link" aria-label="فامارو">
+            <span class="brand-text" data-brand-name>فامارو</span>
+          </a>
+        </div>
+
+        <nav class="main-nav" aria-label="منوی اصلی">
+          <a href="./index.html" class="nav-link">صفحه اصلی</a>
+          <a href="./products.html" class="nav-link active">محصولات</a>
+          <a href="./about.html" class="nav-link">درباره ما</a>
+          <a href="./contact.html" class="nav-link">تماس با ما</a>
+        </nav>
+
+        <div class="header-end">
+          <a href="./#/cart" class="btn btn-outline" aria-label="سبد خرید">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+            <span class="btn-label-desktop">سبد خرید</span>
+            <span class="badge-count" data-cart-count>۰</span>
+          </a>
+          <a href="./#/account" class="btn btn-outline" aria-label="حساب کاربری">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span>
+            <span class="btn-label-desktop">حساب کاربری</span>
+          </a>
+          <a href="https://t.me/famaroStore" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-telegram-link>
+            <span class="material-symbols-outlined" aria-hidden="true">send</span>
+            <span class="btn-label-desktop">پشتیبانی تلگرام</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div id="drawer-backdrop" class="drawer-backdrop"></div>
+    <aside id="mobile-drawer" class="drawer" aria-label="منوی موبایل">
+      <div class="drawer-header">
+        <strong data-brand-name>فامارو</strong>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="بستن منو">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="drawer-body">
+        <a href="./index.html" class="drawer-link"><span class="material-symbols-outlined">home</span>صفحه اصلی</a>
+        <a href="./products.html" class="drawer-link active"><span class="material-symbols-outlined">inventory_2</span>محصولات</a>
+        <a href="./about.html" class="drawer-link"><span class="material-symbols-outlined">info</span>درباره ما</a>
+        <a href="./contact.html" class="drawer-link"><span class="material-symbols-outlined">call</span>تماس با ما</a>
+        <a href="./#/cart" class="drawer-link"><span class="material-symbols-outlined">shopping_bag</span>سبد خرید</a>
+        <a href="./#/admin" class="drawer-link"><span class="material-symbols-outlined">settings</span>مدیریت محتوا</a>
+      </div>
+    </aside>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="kicker">فروشگاه آنلاین</span>
+          <h1 class="page-title">محصولات <span data-brand-name>فامارو</span></h1>
+          <p class="page-subtitle">
+            مجموعه کامل پوشاک زنانه، بچه‌گانه، اکسسوری و لباس زیر
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="toolbar">
+            <div class="field">
+              <label for="filter-search">جستجو</label>
+              <input id="filter-search" type="search" class="input" placeholder="نام محصول، دسته یا کد (مثل FMR-1001)..." />
+            </div>
+            <div class="field">
+              <label for="filter-category">دسته‌بندی</label>
+              <select id="filter-category" class="select">
+                <option value="all">همه دسته‌ها</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="filter-sort">مرتب‌سازی</label>
+              <select id="filter-sort" class="select">
+                <option value="default">پیش‌فرض</option>
+                <option value="price-asc">ارزان‌ترین</option>
+                <option value="price-desc">گران‌ترین</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+            <strong id="products-count">۶ محصول</strong>
+            <a href="./#/cart" class="nav-link">مشاهده سبد خرید</a>
+          </div>
+
+          <div id="products-grid" class="products-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <div>
+            <span class="footer-brand" data-brand-name>فامارو</span>
+            <p data-footer-about>
+              فروشگاه تخصصی پوشاک زنانه و بچه‌گانه، اکسسوری و لباس زیر با تمرکز بر کیفیت، سادگی و اصالت طراحی.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-heading">دسترسی سریع</h3>
+            <ul class="footer-list">
+              <li><a href="./index.html">صفحه اصلی</a></li>
+              <li><a href="./products.html">محصولات</a></li>
+              <li><a href="./about.html">درباره ما</a></li>
+              <li><a href="./contact.html">تماس با ما</a></li>
+              <li><a href="./#/cart">سبد خرید</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-wrap">
+            <div>
+              <h3 class="footer-heading">ارتباط با <span data-brand-name>فامارو</span></h3>
+              <ul class="footer-list">
+                <li>تلفن پشتیبانی: <a href="tel:09391910717" class="ltr" data-phone-link>09391910717</a></li>
+                <li>تلگرام: <a href="https://t.me/famaroStore" target="_blank" rel="noopener noreferrer" class="ltr" data-telegram-link data-telegram-text>https://t.me/famaroStore</a></li>
+                <li>ترب: <a href="https://torob.com" target="_blank" rel="noopener noreferrer">اتصال به سایت ترب</a></li>
+              </ul>
+            </div>
+            <a href="https://trustseal.enamad.ir/" target="_blank" rel="noopener noreferrer" aria-label="نماد اعتماد الکترونیکی">
+              <img src="./assets/enamad-seal.svg" alt="نماد اعتماد الکترونیکی اینماد" class="enamad-seal" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span data-copyright>تمامی حقوق برای فروشگاه فامارو محفوظ است.</span>
+          <span data-shipping-notice>ارسال به سراسر ایران با پست پیشتاز (۳ الی ۵ روز کاری)</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast-container">
+      <div id="app-toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script src="./mine.js"></script>
+  </body>
+</html>
